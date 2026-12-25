@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Zahnaki Abdallah Moina</title>
+<meta name="description" content="Portfolio personnel d'une candidate en alternance en relation client, développement commercial et marketing digital. On y parcourt ses missions filtrables par domaine, sa façon de travailler, ses compétences, son parcours et ses coordonnées. Page bleu nuit et or avec des pétales de sakura et de dahlia qui tombent doucement, cartes en verre et grand titre à empattements. Aussi appelé CV en ligne ou page de présentation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root,:root[data-theme]{color-scheme:dark;--bg:#07122b;--bg2:#0c1d42;--card:rgba(20,40,86,.55);--line:rgba(212,175,55,.22);--ink:#eef2fb;--soft:#a9b7d6;--gold:#d9b44a;--gold2:#f3d684;--blue:#3d6fd8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:radial-gradient(1200px 700px at 70% -10%,var(--bg2),transparent),var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.06;margin:0}
+h2{font-size:clamp(32px,4.6vw,50px);margin-bottom:12px}
+h2 em,h1 em{font-style:italic;color:var(--gold2)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px;position:relative;z-index:2}
+section{padding:80px 0}
+.sub{color:var(--soft);max-width:44em;margin:0 0 32px}
+a{color:inherit}
+.glass{background:var(--card);border:1px solid var(--line);border-radius:18px;backdrop-filter:blur(10px)}
+#aurora{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:3;mix-blend-mode:screen}
+#petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="petals" aria-hidden="true"></canvas>
+<canvas id="aurora" aria-hidden="true"></canvas>
+
+<style>
+nav{position:sticky;top:12px;z-index:10;margin:12px auto 0;max-width:1180px;padding:0 20px}
+nav .in{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:8px 10px 8px 14px;border-radius:999px}
+nav .me{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;line-height:1.2}
+nav .av{width:38px;height:38px;border-radius:50%;object-fit:cover;object-position:50% 30%;filter:grayscale(1);border:1.5px solid var(--gold)}
+nav .mono{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--gold);color:var(--gold2);font-family:Fraunces,serif;font-size:17px}
+nav .links{display:flex;gap:4px;flex-wrap:wrap}
+nav .links a{text-decoration:none;font-size:14.5px;padding:8px 13px;border-radius:999px;color:var(--soft)}
+nav .links a:hover,nav .links a.on{background:rgba(217,180,74,.14);color:var(--ink)}
+nav .links a.li{border:1px solid var(--line);color:var(--ink)}
+@media(max-width:760px){nav .links a:not(.li):not(.c){display:none}}
+</style>
+<nav><div class="in glass"><div class="me"><img class="av" src="IMG_6349.JPG" id="avnav" alt="Zahnaki Abdallah Moina" width="38" height="38"><span>Zahnaki<br>Abdallah Moina</span></div><div class="links"><a href="#top" class="on">Accueil</a><a href="#missions">Missions</a><a href="#methode">Méthode</a><a href="#expertise">Compétences</a><a href="#parcours">Parcours</a><a href="#contact" class="c">Contact</a><a class="li" href="https://www.linkedin.com/in/zahnaki/">LinkedIn ↗</a></div></div></nav>
+
+<style>
+.portrait{margin:0 auto 22px;width:clamp(150px,20vw,200px);aspect-ratio:1;border-radius:50%;padding:6px;background:linear-gradient(160deg,var(--gold2),var(--gold) 45%,var(--blue));box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 28%;border-radius:50%;display:block;filter:grayscale(1)}
+.hero{padding:40px 0 90px;text-align:center;position:relative}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border-radius:999px;font-size:14px;color:var(--soft);margin-bottom:26px}
+.pill i{width:9px;height:9px;border-radius:50%;background:#3ccf8e;box-shadow:0 0 0 4px rgba(60,207,142,.18)}
+.hero h1{font-size:clamp(42px,7.2vw,86px);max-width:12em;margin:0 auto}
+.hero h1 em{display:block;font-size:.62em;margin-top:10px}
+.hero p{max-width:40em;margin:26px auto 30px;color:var(--soft);font-size:17.5px}
+.hero p b{color:var(--ink)}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btns a{min-height:48px;display:inline-flex;align-items:center;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+.btns .p{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1404}
+.btns .s{border:1px solid var(--line);background:var(--card)}
+.float{position:absolute;padding:14px 18px;text-align:left;width:210px;animation:bob 7s ease-in-out infinite}
+.float small{display:block;font-size:12.5px;color:var(--soft)}
+.float b{display:block;font-family:Fraunces,serif;font-size:30px;font-weight:500;color:var(--gold2);line-height:1.1}
+.f1{left:0;top:40px}.f2{right:0;top:20px;animation-delay:-2s}.f3{left:10px;bottom:30px;animation-delay:-4s}.f4{right:10px;bottom:50px;animation-delay:-1s}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@media(max-width:1080px){.float{position:static;width:auto;animation:none}.floats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:40px}}
+</style>
+<header class="hero" id="top"><div class="wrap">
+ <figure class="portrait"><img src="IMG_6349.JPG" alt="Portrait de Zahnaki Abdallah Moina" width="560" height="700"></figure>
+ <div class="pill glass"><i></i>Zahnaki Abdallah Moina · Disponible pour une alternance</div>
+ <h1>Relation client &amp; développement commercial <em>du terrain au marketing digital.</em></h1>
+ <p>En <b>Mastère Manager des Affaires (Bac+5)</b> à Excellence Business School, je cherche une <b>alternance de 2 ans</b>, 4 jours en entreprise et 1 jour à l'école. Plus de 3 ans d'alternance en commerce m'ont appris à accueillir, fidéliser et suivre les chiffres ; un an en communication m'a appris à animer une communauté.</p>
+ <div class="btns"><a class="p" href="#missions">Voir mes missions →</a><a class="s" href="#contact">Me contacter</a></div>
+ <div class="floats">
+  <div class="float glass f1"><small>Alternance en commerce</small><b>3 ans +</b><small>vente, distribution, restauration</small></div>
+  <div class="float glass f2"><small>Excellence Business School</small><b>Bac+5</b><small>Mastère Manager des Affaires · 2026–2028</small></div>
+  <div class="float glass f3"><small>Expériences</small><b>4 entreprises</b><small>La Praline · Franprix · Quick · Comor'Lab</small></div>
+  <div class="float glass f4"><small>Démarrage</small><b>Immédiat</b><small>Sarcelles (95) · Île-de-France</small></div>
+ </div>
+</div></header>
+
+<style>
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.chips button{font:inherit;font-size:14.5px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--soft);cursor:pointer}
+.chips button[aria-pressed=true]{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1404;border-color:transparent;font-weight:600}
+.chips button:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.m{overflow:hidden;display:flex;flex-direction:column}
+.m .art{height:150px;background:linear-gradient(160deg,rgba(61,111,216,.35),rgba(217,180,74,.12));border-bottom:1px solid var(--line)}
+.m .art svg{width:100%;height:100%;display:block}
+.m .body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.m .co{font-size:12.5px;font-weight:600;letter-spacing:.02em;color:var(--gold2)}
+.m h3{font-size:23px}
+.m p{margin:0;color:var(--soft)}
+.m ul{margin:4px 0 0;padding-left:18px}
+.m li{margin-bottom:4px;font-size:15px}
+.m .res{margin-top:auto;align-self:flex-start;font-size:13.5px;padding:6px 14px;border-radius:999px;border:1px solid rgba(60,207,142,.35);color:#5fdca5;background:rgba(60,207,142,.08)}
+</style>
+<section id="missions"><div class="wrap">
+ <h2>Mes missions <em>&amp; réalisations.</em></h2>
+ <p class="sub">Ce que j'ai réellement fait, entreprise par entreprise : le contexte, mes missions et ce que j'en retiens.</p>
+ <div class="chips" id="chips"></div>
+ <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+#methode .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;counter-reset:s}
+#methode .st{padding:22px;position:relative}
+#methode .st b{display:block;font-family:Fraunces,serif;font-size:22px;font-weight:500;margin:10px 0 6px}
+#methode .st p{margin:0;color:var(--soft);font-size:15px}
+#methode .dot{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--gold);color:var(--gold2);font-family:Fraunces,serif;font-size:18px}
+#methode .st:not(:last-child)::after{content:"→";position:absolute;right:-14px;top:30px;color:var(--gold);font-size:20px}
+@media(max-width:900px){#methode .st::after{display:none}}
+</style>
+<section id="methode"><div class="wrap">
+ <h2>Ma méthode, <em>au quotidien.</em></h2>
+ <p class="sub">La même boucle, qu'il s'agisse d'un client au comptoir ou d'une communauté en ligne.</p>
+ <div class="steps" id="steps"></div>
+</div></section>
+
+<style>
+#expertise .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+#expertise .col{padding:24px}
+#expertise h3{font-size:21px;margin-bottom:14px;color:var(--gold2)}
+#expertise ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+#expertise li{font-size:14.5px;padding:6px 12px;border-radius:10px;background:rgba(61,111,216,.18);border:1px solid rgba(61,111,216,.3)}
+</style>
+<section id="expertise"><div class="wrap">
+ <h2>Ce que j'apporte <em>à une équipe.</em></h2>
+ <p class="sub">Des compétences pratiquées en entreprise, pas seulement apprises en cours.</p>
+ <div class="cols" id="skills"></div>
+</div></section>
+
+<style>
+#parcours .tl{position:relative;padding-left:28px;display:grid;gap:18px}
+#parcours .tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--gold),var(--blue))}
+#parcours .it{position:relative;padding:18px 22px}
+#parcours .it::before{content:"";position:absolute;left:-26px;top:24px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--gold)}
+#parcours .it small{color:var(--gold2);font-weight:600;font-size:13.5px}
+#parcours .it b{display:block;font-family:Fraunces,serif;font-size:21px;font-weight:500;margin:2px 0}
+#parcours .it p{margin:0;color:var(--soft);font-size:15px}
+#parcours .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:36px}
+#parcours h3{font-size:24px;margin-bottom:16px}
+</style>
+<section id="parcours"><div class="wrap">
+ <h2>Mon <em>parcours.</em></h2>
+ <p class="sub">Langues : français (langue maternelle), anglais B1. Centres d'intérêt : lecture, sport, musique.</p>
+ <div class="two"><div><h3>Expériences</h3><div class="tl" id="exp"></div></div><div><h3>Formation</h3><div class="tl" id="edu"></div></div></div>
+</div></section>
+
+<style>
+#contact .card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;padding:40px}
+#contact h2{font-size:clamp(34px,5vw,54px)}
+#contact p{color:var(--soft);margin:16px 0 0}
+#contact .rows{display:grid;gap:12px;align-content:center}
+#contact .row{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:16px 18px;border-radius:14px;border:1px solid var(--line);background:rgba(7,18,43,.35);text-decoration:none}
+#contact .row b{font-weight:500;overflow-wrap:anywhere}
+#contact .row small{color:var(--soft);font-size:13px;flex:none}
+@media(max-width:820px){#contact .card{grid-template-columns:minmax(0,1fr);padding:26px}}
+footer{padding:40px 0 60px;border-top:1px solid var(--line);margin-top:40px}
+footer b{font-family:Fraunces,serif;font-style:italic;font-weight:500;font-size:28px;color:var(--gold2);display:block}
+footer span{color:var(--soft);font-size:14px}
+</style>
+<section id="contact"><div class="wrap">
+ <div class="card glass">
+  <div><h2>Parlons de <em>votre équipe.</em></h2><p>Je recherche une alternance de 2 ans en relation client, développement commercial ou marketing digital, au rythme de 4 jours en entreprise et 1 jour à l'école. Disponible immédiatement, basée à Sarcelles (95) et mobile dans toute l'Île-de-France.</p></div>
+  <div class="rows">
+   <div class="row"><b>zahnakisoilihi@gmail.com</b><small>E-mail</small></div>
+   <div class="row"><b>07 58 41 48 60</b><small>Téléphone</small></div>
+   <a class="row" href="https://www.linkedin.com/in/zahnaki/"><b>linkedin.com/in/zahnaki</b><small>LinkedIn ↗</small></a>
+   <div class="row"><b>CV PDF envoyé sur demande</b><small>CV</small></div>
+  </div>
+ </div>
+ <footer><b>Zahnaki Abdallah Moina</b><span>Alternante Mastère Manager des Affaires · relation client, vente &amp; marketing digital · Sarcelles, Île-de-France</span></footer>
+</div></section>
+
+<script>
+{
+const art={
+ client:'<svg viewBox="0 0 320 150"><rect x="40" y="70" width="150" height="16" rx="4" fill="#d9b44a"/><rect x="48" y="86" width="134" height="50" fill="#13285a"/><rect x="60" y="40" width="40" height="30" rx="6" fill="#f3d684"/><circle cx="80" cy="55" r="8" fill="#c78a3a"/><rect x="112" y="44" width="56" height="26" rx="6" fill="#eef2fb"/><circle cx="250" cy="60" r="18" fill="#3d6fd8"/><rect x="226" y="82" width="48" height="54" rx="20" fill="#3d6fd8"/><path d="M200 50c0-8 10-10 12-2 3-8 12-5 12 2 0 9-12 15-12 15s-12-6-12-15z" fill="#f28db2"/></svg>',
+ pilot:'<svg viewBox="0 0 320 150"><g fill="#3d6fd8"><rect x="50" y="90" width="26" height="40" rx="4"/><rect x="88" y="70" width="26" height="60" rx="4"/><rect x="126" y="80" width="26" height="50" rx="4"/></g><rect x="164" y="40" width="26" height="90" rx="4" fill="#d9b44a"/><polyline points="60,80 100,60 140,68 178,30" fill="none" stroke="#f3d684" stroke-width="3"/><g fill="#eef2fb"><circle cx="240" cy="50" r="12"/><circle cx="214" cy="96" r="12"/><circle cx="266" cy="96" r="12"/></g><path d="M240 62 214 84M240 62 266 84" stroke="#d9b44a" stroke-width="2"/></svg>',
+ team:'<svg viewBox="0 0 320 150"><rect x="60" y="30" width="200" height="90" rx="12" fill="#13285a" stroke="#d9b44a"/><g fill="#eef2fb"><circle cx="110" cy="64" r="14"/><circle cx="160" cy="64" r="14"/><circle cx="210" cy="64" r="14"/></g><g fill="#3d6fd8"><rect x="92" y="82" width="36" height="24" rx="10"/><rect x="142" y="82" width="36" height="24" rx="10"/><rect x="192" y="82" width="36" height="24" rx="10"/></g><path d="M118 40l8 8 16-18" stroke="#3ccf8e" stroke-width="4" fill="none"/></svg>',
+ social:'<svg viewBox="0 0 320 150"><rect x="120" y="14" width="80" height="128" rx="14" fill="#0b1838" stroke="#d9b44a"/><rect x="130" y="30" width="60" height="44" rx="6" fill="#3d6fd8"/><path d="M152 42v20l16-10z" fill="#eef2fb"/><rect x="130" y="82" width="60" height="8" rx="4" fill="#a9b7d6"/><rect x="130" y="96" width="40" height="8" rx="4" fill="#a9b7d6"/><path d="M226 50c0-7 9-9 11-2 2-7 11-5 11 2 0 8-11 13-11 13s-11-5-11-13z" fill="#f28db2"/><path d="M240 92c0-6 7-7 9-2 2-5 9-4 9 2 0 6-9 11-9 11s-9-5-9-11z" fill="#d9b44a"/><g stroke="#3d6fd8" stroke-width="3"><line x1="60" y1="50" x2="104" y2="50"/><line x1="60" y1="74" x2="104" y2="74"/><line x1="60" y1="98" x2="104" y2="98"/></g></svg>'
+};
+const cats=[["all","Tout"],["client","Relation client"],["pilot","Pilotage & équipe"],["social","Contenus & social media"]];
+const ms=[
+ ["client","client","LA PRALINE · VILLIERS-LE-BEL · DEPUIS OCT. 2025","Accueil et fidélisation d'une clientèle de proximité","En boulangerie-pâtisserie artisanale, je suis le premier contact du client, du conseil jusqu'à l'encaissement.",["Accueil, conseil et fidélisation","Ventes, encaissements, mise en valeur en vitrine","Normes d'hygiène et de qualité alimentaire"],"Poste actuel, en alternance"],
+ ["pilot","pilot","FRANPRIX · VAL-D'OISE · 2024–2025","Suivi des indicateurs du rayon","J'ai suivi la performance du rayon pour garder des rayons pleins et vendeurs.",["Suivi du CA et de la rotation des stocks","Gestion des stocks et de l'approvisionnement","Échanges avec les fournisseurs"],"18 mois en grande distribution"],
+ ["pilot","team","FRANPRIX · VAL-D'OISE · 2024–2025","Coordination de l'équipe au quotidien","J'ai organisé le travail de l'équipe sur la mise en rayon et le service.",["Répartition des tâches et suivi","Traitement des réclamations clients"],"Équipe coordonnée chaque jour"],
+ ["pilot","team","QUICK · 2023–2024","Formation des nouveaux collaborateurs","En restauration rapide, j'ai fait monter en compétence les nouveaux arrivants.",["Transmission des standards de l'enseigne","Qualité du service et conformité des produits","Contribution aux objectifs commerciaux"],"Rôle d'équipière experte"],
+ ["social","social","COMOR'LAB · 2021–2022","Stratégie éditoriale et community management","Chargée de communication, j'ai construit et animé la présence en ligne de la structure.",["Stratégie éditoriale et contenus digitaux","Animation des réseaux sociaux et de la communauté","Analyse des performances et ajustements"],"1 an en communication digitale"]
+];
+const chips=document.getElementById('chips'),grid=document.getElementById('grid');
+chips.innerHTML=cats.map(([k,l],i)=>`<button type="button" data-k="${k}" aria-pressed="${i==0}">${l}</button>`).join('');
+const draw=k=>{grid.innerHTML=ms.filter(m=>k=="all"||m[0]==k).map(([c,a,co,t,p,l,r])=>`<article class="m glass"><div class="art">${art[a]}</div><div class="body"><span class="co">${co}</span><h3>${t}</h3><p>${p}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><span class="res">${r}</span></div></article>`).join('')};
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;chips.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x==b));draw(b.dataset.k)});
+draw('all');
+document.getElementById('steps').innerHTML=[["Écouter","Accueillir et comprendre le besoin, au comptoir comme en ligne."],["Conseiller","Proposer la bonne solution et mettre en valeur l'offre."],["Suivre","Lire les chiffres : CA, rotation des stocks, performance des publications."],["Ajuster","Traiter les réclamations, former, adapter la stratégie."]].map(([t,d],i)=>`<div class="st glass"><span class="dot">${i+1}</span><b>${t}</b><p>${d}</p></div>`).join('');
+document.getElementById('skills').innerHTML=[["Relation client",["Accueil et conseil","Fidélisation","Réclamations","Sens du service"]],["Commerce & gestion",["Vente et encaissement","Merchandising","Gestion des stocks","Relation fournisseurs","Suivi du CA"]],["Digital & outils",["Stratégie de contenu","Community management","Analyse de performance","Pack Office","Logiciels de caisse"]],["Savoir-être",["Leadership","Rigueur","Adaptabilité","Formation d'équipe"]]].map(([h,l])=>`<div class="col glass"><h3>${h}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+const it=a=>a.map(([d,t,p])=>`<div class="it glass"><small>${d}</small><b>${t}</b><p>${p}</p></div>`).join('');
+document.getElementById('exp').innerHTML=it([["Oct. 2025 – aujourd'hui","Vendeuse polyvalente · La Praline","Alternance, Villiers-le-Bel (95)"],["Avr. 2024 – sept. 2025","Employée libre-service · Franprix","Alternance, Val-d'Oise (95)"],["Nov. 2023 – avr. 2024","Équipière experte · Quick","Alternance"],["Sept. 2021 – sept. 2022","Chargée de communication · Comor'Lab","Communication digitale"]]);
+document.getElementById('edu').innerHTML=it([["2026 – 2028","Mastère Manager des Affaires (Bac+5)","Excellence Business School, Épinay-sur-Seine · en cours"],["2025 – 2026","Bachelor Responsable d'Établissement Marchand","EBM Business School, Gennevilliers · obtenu"],["2023 – 2025","BTS Management Commercial Opérationnel","Obtenu"]]);
+
+/* Pétales de sakura et de dahlia */
+const cv=document.getElementById('petals'),x=cv.getContext('2d'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W=0,H=0,dpr=1,ps=[];
+const kinds=[{c:['#f9c6d8','#f4a6c3','#ffe0ea'],t:'sakura'},{c:['#d9b44a','#f3d684','#c2496f','#e2708f'],t:'dahlia'}];
+const mk=(y)=>{const k=kinds[Math.random()<.6?0:1];return{x:Math.random()*W,y:y??-20-Math.random()*H,s:(k.t=='sakura'?7:9)+Math.random()*7,vy:.35+Math.random()*.7,vx:-.2+Math.random()*.5,r:Math.random()*6.28,vr:-.02+Math.random()*.04,sw:Math.random()*6.28,f:Math.random()*6.28,c:k.c[Math.floor(Math.random()*k.c.length)],t:k.t,a:.55+Math.random()*.35}};
+const size=()=>{dpr=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);const n=Math.round(Math.min(46,W/28));ps=Array.from({length:n},()=>mk(Math.random()*H))};
+const petal=p=>{x.save();x.translate(p.x,p.y);x.rotate(p.r);x.scale(1,.55+.45*Math.abs(Math.cos(p.f)));x.globalAlpha=p.a;x.fillStyle=p.c;x.beginPath();const s=p.s;
+ if(p.t=='sakura'){x.moveTo(0,-s);x.bezierCurveTo(s*.9,-s*.8,s*.8,s*.5,0,s);x.bezierCurveTo(-s*.8,s*.5,-s*.9,-s*.8,0,-s);x.fill();x.globalAlpha=p.a*.5;x.fillStyle='#fff';x.beginPath();x.moveTo(0,-s);x.lineTo(-s*.18,-s*.62);x.lineTo(s*.18,-s*.62);x.fill()}
+ else{x.moveTo(0,-s*1.3);x.quadraticCurveTo(s*.55,-s*.2,s*.18,s);x.lineTo(-s*.18,s);x.quadraticCurveTo(-s*.55,-s*.2,0,-s*1.3);x.fill();x.globalAlpha=p.a*.35;x.strokeStyle='#fff';x.lineWidth=.8;x.beginPath();x.moveTo(0,-s);x.lineTo(0,s*.8);x.stroke()}
+ x.restore()};
+const tick=()=>{x.clearRect(0,0,W,H);for(const p of ps){p.sw+=.012;p.f+=.03;p.r+=p.vr;p.y+=p.vy;p.x+=p.vx+Math.sin(p.sw)*.5;if(p.y>H+20||p.x<-30||p.x>W+30)Object.assign(p,mk());petal(p)}if(!still)requestAnimationFrame(tick)};
+addEventListener('resize',size);size();tick();
+
+const links=[...document.querySelectorAll('nav .links a[href^="#"]')],secs=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+e.target.id))}},{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>io.observe(s));
+}
+
+/* Sillage aurore boréale */
+{
+const cv=document.getElementById('aurora'),g=cv.getContext('2d'),fine=matchMedia('(pointer:fine)').matches,calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(fine&&!calm){
+let W,H,d=1,pts=[],last=null,on=false,t=0;
+const fit=()=>{d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0)};
+fit();addEventListener('resize',fit);
+addEventListener('pointermove',e=>{const p={x:e.clientX,y:e.clientY,life:1};if(last){const dx=p.x-last.x,dy=p.y-last.y,n=Math.min(8,Math.ceil(Math.hypot(dx,dy)/6));for(let i=1;i<=n;i++)pts.push({x:last.x+dx*i/n,y:last.y+dy*i/n,life:1,h:t})}else pts.push({...p,h:t});last=p;if(!on){on=true;requestAnimationFrame(loop)}},{passive:true});
+addEventListener('pointerleave',()=>last=null);
+const hue=h=>{const c=[[60,255,170],[40,220,255],[120,110,255],[230,120,255],[217,180,74]];const k=(h/60)%c.length,i=Math.floor(k),f=k-i,a=c[i],b=c[(i+1)%c.length];return a.map((v,j)=>Math.round(v+(b[j]-v)*f))};
+function loop(){t+=1;g.clearRect(0,0,W,H);g.globalCompositeOperation='lighter';
+ for(const p of pts){p.life-=.018;p.y-=.35;p.x+=Math.sin((p.h+t)*.05)*.3;if(p.life<=0)continue;const [r,gg,b]=hue(p.h+t*.6),rad=46*p.life+10,gr=g.createRadialGradient(p.x,p.y,0,p.x,p.y,rad);gr.addColorStop(0,`rgba(${r},${gg},${b},${.55*p.life})`);gr.addColorStop(.45,`rgba(${r},${gg},${b},${.22*p.life})`);gr.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=gr;g.beginPath();g.arc(p.x,p.y,rad,0,6.2832);g.fill()}
+ pts=pts.filter(p=>p.life>0);if(pts.length>420)pts.splice(0,pts.length-420);
+ if(last){const [r,gg,b]=hue(t*.6);g.fillStyle=`rgba(${r},${gg},${b},.9)`;g.beginPath();g.arc(last.x,last.y,3,0,6.2832);g.fill()}
+ g.globalCompositeOperation='source-over';
+ if(pts.length)requestAnimationFrame(loop);else on=false}
+}
+}
+</script>
+</body>
+</html>
